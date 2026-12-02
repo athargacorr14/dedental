@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DE DENTAL Metland Cibitung — klinik gigi dengan fokus pada kenyamanan dan kualitas perawatan. Konsultasi, perawatan, dan senyum sehat untuk seluruh keluarga.">
+  <meta name="theme-color" content="#f4f7f5">
+  <title>DE DENTAL | Klinik Gigi Metland Cibitung</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <!-- Pratinjau saat link dibagikan (WhatsApp, Instagram, Facebook, X).
+       Setelah punya domain, ganti path gambar menjadi URL lengkap, mis. https://domainanda.com/assets/de-dental-clinic.webp -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="DE DENTAL Metland Cibitung">
+  <meta property="og:title" content="DE DENTAL | Klinik Gigi Metland Cibitung">
+  <meta property="og:description" content="Klinik gigi yang nyaman untuk seluruh keluarga di Metland Cibitung. Buat janji lewat WhatsApp dalam 1 menit.">
+  <meta property="og:image" content="assets/de-dental-clinic.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Data terstruktur untuk Google (hasil pencarian & Maps). Lengkapi telephone, alamat jalan & jam buka bila sudah pasti. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "DE DENTAL Metland Cibitung",
+    "description": "Klinik gigi dengan fokus pada kenyamanan dan kualitas perawatan untuk anak, dewasa, dan keluarga.",
+    "image": "assets/de-dental-clinic.webp",
+    "logo": "assets/logo-de-dental.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cibitung",
+      "addressRegion": "Jawa Barat",
+      "addressCountry": "ID"
+    },
+    "areaServed": "Metland Cibitung, Kabupaten Bekasi",
+    "medicalSpecialty": "Dentistry",
+    "availableService": [
+      {"@type": "MedicalProcedure", "name": "Pemeriksaan & Konsultasi Gigi"},
+      {"@type": "MedicalProcedure", "name": "Pembersihan Karang Gigi (Scaling)"},
+      {"@type": "MedicalProcedure", "name": "Tambal Gigi"},
+      {"@type": "MedicalProcedure", "name": "Kawat Gigi (Ortodonti)"},
+      {"@type": "MedicalProcedure", "name": "Pemutihan Gigi"},
+      {"@type": "MedicalProcedure", "name": "Perawatan Gigi Anak"}
+    ]
+  }
+  </script>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="antigravity.css">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&h=1150&q=80">
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="antigravity.js" defer></script>
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#tentang">Lewati ke konten</a>
+  <canvas id="ag-field" aria-hidden="true"></canvas>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="assets/logo-icon.png" alt="">
+      <span class="ag-pre-shadow"></span>
+      <div class="preloader-bar"><span></span></div>
+      <small>DE DENTAL · METLAND CIBITUNG</small>
+    </div>
+    <div class="preloader-curtain"></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#beranda" aria-label="DE DENTAL beranda">
+        <img class="brand-logo" src="assets/logo-icon.png" alt="Logo DE DENTAL">
+        <span class="brand-copy"><strong>DE DENTAL</strong><small>METLAND CIBITUNG</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#dokter">Dokter</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak">Kontak</a>
+        <a class="nav-cta" href="#booking">Buat Janji <span class="arrow">↗</span></a>
+      </nav>
+      <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="beranda">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span><span class="blob blob-2"></span>
+        <div class="hero-grid"></div>
+      </div>
+
+      <!-- objek melayang (antigravity) -->
+      <div class="ag-orbs" aria-hidden="true">
+        <span class="ag-orb ag-sphere glass o-h1" data-depth="-38" data-float="22" data-period="8" data-phase="0.4" data-rise="0.12"></span>
+        <span class="ag-orb ag-sphere gold o-h2" data-depth="-60" data-float="14" data-period="5.5" data-phase="2" data-rise="0.22"></span>
+        <span class="ag-orb ag-ring o-h3" data-depth="22" data-float="18" data-period="9" data-phase="1.2" data-rise="0.08"></span>
+        <span class="ag-orb ag-sphere o-h4" data-depth="-46" data-float="10" data-period="6" data-phase="3.1" data-rise="0.3"></span>
+        <img class="ag-orb ag-tooth o-h5" src="assets/logo-icon.png" alt="" data-depth="-30" data-float="20" data-period="7.5" data-phase="4" data-rise="0.18">
+      </div>
+
+      <div class="hero-copy">
+        <div class="eyebrow" data-anim="fade" data-delay="1"><span class="pulse-dot"></span> KLINIK GIGI · METLAND CIBITUNG</div>
+        <h1 class="split" data-delay="2">Senyum sehat, <em>percaya diri</em> setiap hari.</h1>
+        <p data-anim="up" data-delay="4">Tempat di mana kenyamanan dan kualitas perawatan menjadi prioritas kami. Mulai perjalanan menuju senyum terbaikmu bersama DE DENTAL.</p>
+        <div class="hero-actions" data-anim="up" data-delay="5">
+          <a class="button button-gold magnetic" href="#booking"><span>Buat Janji Sekarang</span> <span class="arrow">↗</span></a>
+          <a class="button button-outline" href="#layanan">Lihat Layanan</a>
+        </div>
+        <ul class="hero-badges" data-anim="up" data-delay="6">
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Suasana nyaman</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Alat steril</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Penjelasan jelas</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <span class="ag-ground g-photo" data-ground data-period="7" data-phase="0" data-depth="6" aria-hidden="true"></span>
+        <span class="ag-ground g-badge" data-ground data-period="6" data-phase="1.5" data-depth="14" aria-hidden="true"></span>
+        <div class="hero-photo" data-anim="clip" data-delay="2" data-depth="10" data-float="16" data-period="7" data-phase="0">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&h=1150&q=80" alt="Senyum sehat dan percaya diri" data-speed="0.05">
+        </div>
+        <div class="hero-photo-sm" data-anim="up" data-delay="5" data-depth="24" data-float="10" data-period="6.5" data-phase="2.4">
+          <img src="https://images.unsplash.com/photo-1609207825181-52d3214556dd?auto=format&fit=crop&w=600&h=600&q=80" alt="Ruang perawatan klinik gigi yang modern">
+        </div>
+        <div class="spin-badge" data-anim="zoom" data-delay="6" aria-hidden="true" data-depth="14" data-float="18" data-period="6" data-phase="1.5">
+          <svg viewBox="0 0 200 200"><defs><path id="circlePath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+            <text><textPath href="#circlePath">YOUR SMILE · OUR CARE · DE DENTAL · METLAND CIBITUNG ·</textPath></text></svg>
+          <img src="assets/logo-icon.png" alt="">
+        </div>
+        <div class="glass-chip chip-1" data-anim="left" data-delay="6" data-depth="32"><span class="chip-ic"><svg viewBox="0 0 24 24"><path d="M12 4c3 0 5 1.6 5 4.5 0 2.4-1 4-1.4 6.6-.4 2.8-.9 6.9-2.2 6.9s-1.1-4.4-1.4-4.4-.1 4.4-1.4 4.4S9 17.9 8.4 15.1C8 12.5 7 10.9 7 8.5 7 5.6 9 4 12 4z"/></svg></span><span><strong>Perawatan Personal</strong><small>Sesuai kebutuhanmu</small></span></div>
+        <div class="glass-chip chip-2" data-anim="right" data-delay="7" data-depth="20"><span class="chip-ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><span><strong>Higienis &amp; Steril</strong><small>Standar kebersihan</small></span></div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Nyaman</span><b>✦</b><span>Higienis</span><b>✦</b><span>Ramah Keluarga</span><b>✦</b><span>Terpercaya</span><b>✦</b><span>Senyum Sehat</span><b>✦</b><span>Metland Cibitung</span><b>✦</b>
+        <span>Nyaman</span><b>✦</b><span>Higienis</span><b>✦</b><span>Ramah Keluarga</span><b>✦</b><span>Terpercaya</span><b>✦</b><span>Senyum Sehat</span><b>✦</b><span>Metland Cibitung</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ MANIFESTO (scroll text reveal) ============ -->
+    <section class="manifesto section-pad" aria-label="Filosofi DE DENTAL">
+      <span class="ag-orb ag-sphere glass o-m1" aria-hidden="true" data-depth="-24" data-float="20" data-period="9" data-phase="1" data-rise="0.2"></span>
+      <span class="ag-orb ag-sphere gold o-m2" aria-hidden="true" data-depth="-40" data-float="12" data-period="6" data-phase="2.6" data-rise="0.32"></span>
+      <span class="ag-orb ag-ring mint o-m3" aria-hidden="true" data-depth="18" data-float="16" data-period="10" data-phase="0.3" data-rise="0.14"></span>
+      <div class="manifesto-inner">
+        <img class="manifesto-mark" src="assets/logo-icon-dark.png" alt="" data-anim="zoom">
+        <p class="reveal-text">Kami percaya setiap senyum layak dirawat dengan <em>sabar,</em> dijelaskan dengan <em>jelas,</em> dan ditangani dengan <em>penuh perhatian</em> — agar setiap kunjungan terasa tenang untuk Anda dan keluarga.</p>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG ============ -->
+    <section class="about section-pad" id="tentang">
+      <div class="about-visual">
+        <div class="about-main" data-anim="clip">
+          <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?auto=format&fit=crop&w=900&h=1100&q=80" alt="Dokter gigi merawat pasien dengan teliti" loading="lazy" data-speed="0.06">
+        </div>
+        <div class="about-inset" data-anim="up" data-delay="3" data-depth="18" data-float="10" data-period="7" data-phase="1">
+          <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&h=600&q=80" alt="Sikat gigi bambu di kamar mandi yang bersih" loading="lazy">
+        </div>
+        <div class="about-note" data-anim="left" data-delay="4" data-depth="30">
+          <span class="v-ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></span>
+          <span><strong>Perawatan penuh perhatian</strong><small>Untuk anak, dewasa &amp; keluarga</small></span>
+        </div>
+      </div>
+      <div class="about-copy">
+        <div class="section-kicker" data-anim="fade">01 — TENTANG KAMI</div>
+        <h2 class="split">Lebih dari sekadar <em>perawatan gigi.</em></h2>
+        <p class="lead" data-anim="up">Kami percaya setiap orang berhak mendapatkan pengalaman perawatan gigi yang nyaman, jelas, dan penuh perhatian.</p>
+        <p data-anim="up" data-delay="1">Di DE DENTAL, kenyamanan pasien dan kualitas perawatan menjadi prioritas. Kami membantu Anda menjaga kesehatan gigi dan merawat senyum dengan lebih percaya diri — untuk anak, dewasa, hingga seluruh keluarga.</p>
+        <div class="value-cards">
+          <div class="value-card" data-anim="up" data-delay="2"><span class="v-ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></span><strong>Nyaman</strong><small>Suasana ramah dan menenangkan.</small></div>
+          <div class="value-card" data-anim="up" data-delay="3"><span class="v-ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg></span><strong>Komunikatif</strong><small>Penjelasan perawatan yang jelas.</small></div>
+          <div class="value-card" data-anim="up" data-delay="4"><span class="v-ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><strong>Terpercaya</strong><small>Mengutamakan kualitas &amp; keamanan.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAYANAN ============ -->
+    <section class="services section-pad" id="layanan">
+      <span class="ag-orb ag-sphere o-s1" aria-hidden="true" data-depth="-30" data-float="14" data-period="7" data-phase="0.8" data-rise="0.18"></span>
+      <span class="ag-orb ag-sphere gold o-s2" aria-hidden="true" data-depth="-50" data-float="10" data-period="5" data-phase="2" data-rise="0.3"></span>
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker" data-anim="fade">02 — LAYANAN KAMI</div>
+          <h2 class="split">Perawatan untuk <em>setiap kebutuhan.</em></h2>
+        </div>
+        <p data-anim="up">Temukan perawatan yang sesuai untuk kesehatan gigi dan senyum Anda. Konsultasikan pilihan terbaik bersama dokter kami.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card tilt" data-anim="rise" data-delay="0">
+          <div class="s-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.3-4.3"/></svg></div>
+          <span class="s-num">01</span><h3>Pemeriksaan &amp; Konsultasi</h3>
+          <p>Awali dengan pemeriksaan menyeluruh untuk memahami kondisi gigi dan mulut Anda.</p>
+          <a href="#booking" class="s-link">Konsultasi <span class="s-arrow">→</span></a>
+        </article>
+        <article class="service-card tilt" data-anim="rise" data-delay="1">
+          <div class="s-ic"><svg viewBox="0 0 24 24"><path d="M12 3c3 0 5 1.6 5 4.5 0 2.4-1 4-1.4 6.6-.4 2.8-.9 6.9-2.2 6.9s-1.1-4.4-1.4-4.4-.1 4.4-1.4 4.4S9 16.9 8.4 14.1C8 11.5 7 9.9 7 7.5 7 4.6 9 3 12 3z"/><path d="M9 7.5h6"/></svg></div>
+          <span class="s-num">02</span><h3>Pembersihan Karang Gigi</h3>
+          <p>Scaling untuk membersihkan plak dan karang gigi agar gusi tetap sehat.</p>
+          <a href="#booking" class="s-link">Konsultasi <span class="s-arrow">→</span></a>
+        </article>
+        <article class="service-card tilt" data-anim="rise" data-delay="2">
+          <div class="s-ic"><svg viewBox="0 0 24 24"><path d="M4 20l6-6M14 4l6 6-8 8-6-6z"/><path d="M13 9l2 2"/></svg></div>
+          <span class="s-num">03</span><h3>Tambal Gigi</h3>
+          <p>Restorasi gigi berlubang dengan bahan yang menyerupai warna gigi asli.</p>
+          <a href="#booking" class="s-link">Konsultasi <span class="s-arrow">→</span></a>
+        </article>
+        <article class="service-card tilt" data-anim="rise" data-delay="0">
+          <div class="s-ic"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/><circle cx="8" cy="8" r="1.6"/><circle cx="12" cy="8" r="1.6"/><circle cx="16" cy="8" r="1.6"/><circle cx="8" cy="16" r="1.6"/><circle cx="12" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/></svg></div>
+          <span class="s-num">04</span><h3>Kawat Gigi (Ortodonti)</h3>
+          <p>Merapikan susunan gigi untuk fungsi kunyah dan estetika senyum yang lebih baik.</p>
+          <a href="#booking" class="s-link">Konsultasi <span class="s-arrow">→</span></a>
+        </article>
+        <article class="service-card tilt" data-anim="rise" data-delay="1">
+          <div class="s-ic"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2L19 19M5 19l2.8-2.8M16.2 7.8L19 5"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <span class="s-num">05</span><h3>Pemutihan Gigi</h3>
+          <p>Bleaching untuk membantu senyum tampak lebih cerah sesuai indikasi dokter.</p>
+          <a href="#booking" class="s-link">Konsultasi <span class="s-arrow">→</span></a>
+        </article>
+        <article class="service-card tilt" data-anim="rise" data-delay="2">
+          <div class="s-ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 20c.2-2.6 1.4-4.4 3.5-4.4 2 0 3 1.6 3 4.4"/></svg></div>
+          <span class="s-num">06</span><h3>Perawatan Gigi Anak</h3>
+          <p>Pendekatan yang ramah agar si kecil merasa aman dan nyaman saat ke dokter gigi.</p>
+          <a href="#booking" class="s-link">Konsultasi <span class="s-arrow">→</span></a>
+        </article>
+      </div>
+      <p class="fine-note" data-anim="fade">*Ketersediaan tindakan, indikasi, dan biaya perlu dikonfirmasi langsung kepada klinik.</p>
+    </section>
+
+    <!-- ============ CEK KELUHAN (penunjuk perawatan interaktif) ============ -->
+    <section class="finder section-pad" id="cek-keluhan" aria-label="Cek keluhan gigi">
+      <div class="finder-card">
+        <div class="finder-copy">
+          <div class="section-kicker" data-anim="fade">CEK KELUHAN · 30 DETIK</div>
+          <h2 class="split">Apa yang sedang kamu <em>rasakan?</em></h2>
+          <p data-anim="up">Pilih keluhanmu, kami tunjukkan perawatan yang biasanya cocok, lalu langsung buat janji. Diagnosis tetap dilakukan dokter saat pemeriksaan.</p>
+          <div class="finder-chips" role="radiogroup" aria-label="Pilih keluhan" data-anim="up" data-delay="1">
+            <button type="button" class="f-chip" role="radio" aria-checked="false" data-key="ngilu">Gigi ngilu / berlubang</button>
+            <button type="button" class="f-chip" role="radio" aria-checked="false" data-key="gusi">Gusi berdarah / karang gigi</button>
+            <button type="button" class="f-chip" role="radio" aria-checked="false" data-key="rapi">Gigi tidak rapi</button>
+            <button type="button" class="f-chip" role="radio" aria-checked="false" data-key="cerah">Gigi kurang cerah</button>
+            <button type="button" class="f-chip" role="radio" aria-checked="false" data-key="anak">Untuk anak saya</button>
+            <button type="button" class="f-chip" role="radio" aria-checked="false" data-key="periksa">Sakit gigi / belum tahu</button>
+          </div>
+        </div>
+        <div class="finder-result" data-anim="right" aria-live="polite">
+          <div class="fr-empty">
+            <span class="fr-orb" aria-hidden="true"></span>
+            <strong>Pilih salah satu keluhan</strong>
+            <small>Rekomendasi perawatan akan muncul di sini.</small>
+          </div>
+          <div class="fr-body" hidden>
+            <span class="fr-label">Perawatan yang biasanya cocok</span>
+            <h3 class="fr-title"></h3>
+            <p class="fr-desc"></p>
+            <p class="fr-tip"></p>
+            <div class="fr-actions">
+              <a class="button button-gold fr-book" href="#booking"><span>Buat janji untuk ini</span> <span class="arrow">↗</span></a>
+              <a class="fr-wa" href="#" target="_blank" rel="noopener">Tanya dulu via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOKTER ============ -->
+    <!-- GANTI: nama, peran, jadwal, dan foto dengan data dokter asli DE DENTAL -->
+    <section class="doctors section-pad" id="dokter">
+      <div class="section-heading center">
+        <div>
+          <div class="section-kicker" data-anim="fade">03 — TIM DOKTER</div>
+          <h2 class="split">Ditangani oleh <em>tangan yang tepat.</em></h2>
+        </div>
+        <p data-anim="up">Tim dokter gigi kami siap mendengarkan keluhan Anda, menjelaskan kondisi dengan jelas, dan merekomendasikan perawatan yang sesuai.</p>
+      </div>
+      <div class="doctor-grid">
+        <article class="doctor-card" data-anim="up" data-delay="0">
+          <div class="doc-photo">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&h=860&q=80" alt="Foto ilustrasi dokter gigi" loading="lazy">
+            <div class="doc-overlay">
+              <a href="#booking" class="doc-btn">Buat Janji <span class="arrow">↗</span></a>
+            </div>
+            <span class="doc-tag">Dokter Gigi Umum</span>
+          </div>
+          <div class="doc-info">
+            <h3>drg. Nama Dokter</h3>
+            <p>Pemeriksaan, konsultasi &amp; perawatan umum</p>
+            <div class="doc-schedule"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Jadwal: hubungi klinik</div>
+          </div>
+        </article>
+        <article class="doctor-card" data-anim="up" data-delay="1">
+          <div class="doc-photo">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&h=860&q=80" alt="Foto ilustrasi dokter gigi" loading="lazy">
+            <div class="doc-overlay">
+              <a href="#booking" class="doc-btn">Buat Janji <span class="arrow">↗</span></a>
+            </div>
+            <span class="doc-tag">Dokter Gigi</span>
+          </div>
+          <div class="doc-info">
+            <h3>drg. Nama Dokter</h3>
+            <p>Perawatan restoratif &amp; estetika</p>
+            <div class="doc-schedule"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Jadwal: hubungi klinik</div>
+          </div>
+        </article>
+        <article class="doctor-card" data-anim="up" data-delay="2">
+          <div class="doc-photo">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&h=860&q=80" alt="Foto ilustrasi dokter gigi" loading="lazy">
+            <div class="doc-overlay">
+              <a href="#booking" class="doc-btn">Buat Janji <span class="arrow">↗</span></a>
+            </div>
+            <span class="doc-tag">Dokter Gigi</span>
+          </div>
+          <div class="doc-info">
+            <h3>drg. Nama Dokter</h3>
+            <p>Perawatan gigi anak &amp; keluarga</p>
+            <div class="doc-schedule"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Jadwal: hubungi klinik</div>
+          </div>
+        </article>
+      </div>
+      <p class="fine-note center" data-anim="fade">Foto di atas adalah ilustrasi. Ganti dengan foto, nama, dan jadwal praktik dokter DE DENTAL yang sebenarnya.</p>
+    </section>
+
+    <!-- ============ FASILITAS ============ -->
+    <section class="facilities section-pad" id="fasilitas">
+      <div class="facilities-top">
+        <div>
+          <div class="section-kicker light" data-anim="fade">04 — FASILITAS KLINIK</div>
+          <h2 class="split">Ruang yang bersih, hangat &amp; <em>menyambut.</em></h2>
+        </div>
+        <p data-anim="up">Setiap sudut klinik kami dirancang agar kunjungan Anda terasa lebih tenang — dari ruang tunggu hingga ruang perawatan.</p>
+      </div>
+
+      <div class="facility-features">
+        <div class="f-feature" data-anim="up" data-delay="0"><span class="f-ic"><svg viewBox="0 0 24 24"><path d="M4 18v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6M2 18h20M6 9V6h12v3"/></svg></span><div><strong>Ruang Tunggu Nyaman</strong><small>Sejuk, bersih, dan tenang.</small></div></div>
+        <div class="f-feature" data-anim="up" data-delay="1"><span class="f-ic"><svg viewBox="0 0 24 24"><path d="M3 17h11l3-6h4M7 17v3M14 17v3M5 13l3-7h4"/></svg></span><div><strong>Dental Unit Modern</strong><small>Kursi perawatan ergonomis.</small></div></div>
+        <div class="f-feature" data-anim="up" data-delay="2"><span class="f-ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div><strong>Sterilisasi Alat</strong><small>Prosedur kebersihan terjaga.</small></div></div>
+        <div class="f-feature" data-anim="up" data-delay="3"><span class="f-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span><div><strong>Resepsionis Ramah</strong><small>Siap membantu jadwal Anda.</small></div></div>
+      </div>
+
+      <div class="bento">
+        <figure class="bento-item b-large" data-anim="clip" data-full="assets/clinic-reception.webp" tabindex="0" role="button" aria-label="Perbesar foto Resepsionis &amp; Lobi">
+          <img src="assets/clinic-reception.webp" alt="Resepsionis DE DENTAL" loading="lazy" data-speed="0.05">
+          <figcaption><span>01</span>Resepsionis &amp; Lobi</figcaption>
+        </figure>
+        <figure class="bento-item" data-anim="clip" data-delay="1" data-full="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1600&q=85" tabindex="0" role="button" aria-label="Perbesar foto Ruang Perawatan">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Ruang perawatan gigi" loading="lazy" data-speed="0.07">
+          <figcaption><span>02</span>Ruang Perawatan</figcaption>
+        </figure>
+        <figure class="bento-item" data-anim="clip" data-delay="2" data-full="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1600&q=85" tabindex="0" role="button" aria-label="Perbesar foto Dental Unit">
+          <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=80" alt="Kursi dental unit" loading="lazy" data-speed="0.07">
+          <figcaption><span>03</span>Dental Unit</figcaption>
+        </figure>
+        <figure class="bento-item b-wide" data-anim="clip" data-delay="1" data-full="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1600&q=85" tabindex="0" role="button" aria-label="Perbesar foto Ruang Konsultasi">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1000&q=80" alt="Konsultasi dengan layar" loading="lazy" data-speed="0.07">
+          <figcaption><span>04</span>Ruang Konsultasi</figcaption>
+        </figure>
+        <figure class="bento-item" data-anim="clip" data-delay="2" data-full="https://images.unsplash.com/photo-1629909615957-be38d48fbbe6?auto=format&fit=crop&w=1600&q=85" tabindex="0" role="button" aria-label="Perbesar foto Area Klinik">
+          <img src="https://images.unsplash.com/photo-1629909615957-be38d48fbbe6?auto=format&fit=crop&w=800&q=80" alt="Interior klinik" loading="lazy" data-speed="0.07">
+          <figcaption><span>05</span>Area Klinik</figcaption>
+        </figure>
+      </div>
+      <p class="fine-note light" data-anim="fade">Klik foto untuk memperbesar. Foto 02–05 adalah ilustrasi — ganti dengan dokumentasi asli klinik.</p>
+    </section>
+
+    <!-- ============ ALUR ============ -->
+    <section class="steps section-pad">
+      <div class="section-heading center">
+        <div>
+          <div class="section-kicker" data-anim="fade">05 — ALUR KUNJUNGAN</div>
+          <h2 class="split">Mudah, cepat, <em>tanpa ribet.</em></h2>
+        </div>
+      </div>
+      <div class="steps-track">
+        <div class="steps-line"><span></span></div>
+        <div class="step" data-anim="up" data-delay="0"><span class="step-num">1</span><h3>Hubungi Kami</h3><p>Isi formulir atau chat WhatsApp untuk membuat janji.</p></div>
+        <div class="step" data-anim="up" data-delay="1"><span class="step-num">2</span><h3>Konfirmasi Jadwal</h3><p>Tim kami mengonfirmasi waktu kunjungan yang sesuai.</p></div>
+        <div class="step" data-anim="up" data-delay="2"><span class="step-num">3</span><h3>Pemeriksaan</h3><p>Dokter memeriksa dan menjelaskan pilihan perawatan.</p></div>
+        <div class="step" data-anim="up" data-delay="3"><span class="step-num">4</span><h3>Senyum Sehat</h3><p>Jalani perawatan dengan nyaman dan pulang lebih percaya diri.</p></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONI (CAROUSEL) ============ -->
+    <!-- GANTI: isi dengan ulasan asli pasien (mis. dari Google Maps) beserta izin mereka -->
+    <section class="testimonials section-pad" id="testimoni">
+      <span class="ag-orb ag-sphere glass o-t1" aria-hidden="true" data-depth="-28" data-float="18" data-period="8" data-phase="1.7" data-rise="0.16"></span>
+      <span class="ag-orb ag-sphere gold o-t2" aria-hidden="true" data-depth="-44" data-float="10" data-period="5.5" data-phase="0.2" data-rise="0.28"></span>
+      <div class="section-heading center">
+        <div>
+          <div class="section-kicker" data-anim="fade">06 — TESTIMONI</div>
+          <h2 class="split">Cerita senyum <em>pasien kami.</em></h2>
+        </div>
+      </div>
+
+      <div class="carousel" data-anim="fade" aria-roledescription="carousel" aria-label="Testimoni pasien" tabindex="0">
+        <div class="carousel-stage">
+          <article class="t-card">
+            <div class="t-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>“Kliniknya bersih dan nyaman. Dokternya sabar menjelaskan kondisi gigi saya sebelum tindakan, jadi saya tidak cemas.”</p>
+            <div class="t-person"><span class="t-avatar">AR</span><span><strong>A. R.</strong><small>Pasien Scaling</small></span></div>
+          </article>
+          <article class="t-card">
+            <div class="t-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>“Anak saya biasanya takut ke dokter gigi, tapi di sini suasananya ramah. Pulangnya malah minta kontrol lagi!”</p>
+            <div class="t-person"><span class="t-avatar">DS</span><span><strong>D. S.</strong><small>Orang tua pasien anak</small></span></div>
+          </article>
+          <article class="t-card">
+            <div class="t-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>“Pelayanan resepsionis cepat, jadwal jelas, dan ruang tunggunya adem. Recommended untuk warga Metland.”</p>
+            <div class="t-person"><span class="t-avatar">RN</span><span><strong>R. N.</strong><small>Pasien Konsultasi</small></span></div>
+          </article>
+          <article class="t-card">
+            <div class="t-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>“Tambal gigi di sini rapi dan warnanya menyatu. Dokternya juga kasih tips merawat gigi di rumah.”</p>
+            <div class="t-person"><span class="t-avatar">FH</span><span><strong>F. H.</strong><small>Pasien Tambal Gigi</small></span></div>
+          </article>
+          <article class="t-card">
+            <div class="t-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>“Konsultasi kawat gigi dijelaskan step by step termasuk estimasi waktunya. Jadi lebih yakin untuk mulai.”</p>
+            <div class="t-person"><span class="t-avatar">MP</span><span><strong>M. P.</strong><small>Pasien Ortodonti</small></span></div>
+          </article>
+        </div>
+        <div class="carousel-controls">
+          <button class="c-btn c-prev" aria-label="Testimoni sebelumnya"><svg class="ic" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <div class="c-dots" role="tablist"></div>
+          <button class="c-btn c-next" aria-label="Testimoni berikutnya"><svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <p class="fine-note center" data-anim="fade">Contoh testimoni untuk tampilan — ganti dengan ulasan asli pasien. <a class="inline-link" data-link="maps" href="#" target="_blank" rel="noopener">Lihat ulasan di Google Maps ↗</a></p>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section-pad" id="faq">
+      <div class="faq-intro">
+        <div class="section-kicker" data-anim="fade">07 — PERTANYAAN UMUM</div>
+        <h2 class="split">Yang sering <em>ditanyakan.</em></h2>
+        <p data-anim="up">Belum menemukan jawabannya? Tim kami dengan senang hati membantu lewat WhatsApp.</p>
+        <a class="faq-help" data-link="whatsapp" href="#" target="_blank" rel="noopener" data-anim="up" data-delay="1">
+          <span class="wa-ic"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span>
+          <span><small>Masih ada pertanyaan?</small><strong>Tanya via WhatsApp</strong></span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" data-anim="up">
+          <button class="faq-q" aria-expanded="false"><span>Apakah perlu membuat janji terlebih dahulu?</span><i class="faq-plus" aria-hidden="true"></i></button>
+          <div class="faq-a"><div><p>Kami menyarankan membuat janji melalui formulir atau WhatsApp agar jadwal kunjungan dan dokter dapat disiapkan, sehingga waktu tunggu Anda lebih singkat.</p></div></div>
+        </div>
+        <div class="faq-item" data-anim="up" data-delay="1">
+          <button class="faq-q" aria-expanded="false"><span>Berapa biaya perawatan di DE DENTAL?</span><i class="faq-plus" aria-hidden="true"></i></button>
+          <div class="faq-a"><div><p>Biaya bergantung pada kondisi gigi dan jenis tindakan. Dokter akan menjelaskan pilihan perawatan beserta estimasi biayanya setelah pemeriksaan.</p></div></div>
+        </div>
+        <div class="faq-item" data-anim="up" data-delay="2">
+          <button class="faq-q" aria-expanded="false"><span>Apakah DE DENTAL melayani pasien anak?</span><i class="faq-plus" aria-hidden="true"></i></button>
+          <div class="faq-a"><div><p>Ya. Kami memiliki layanan perawatan gigi anak dengan pendekatan yang ramah agar si kecil merasa aman dan nyaman.</p></div></div>
+        </div>
+        <div class="faq-item" data-anim="up" data-delay="3">
+          <button class="faq-q" aria-expanded="false"><span>Seberapa sering sebaiknya kontrol ke dokter gigi?</span><i class="faq-plus" aria-hidden="true"></i></button>
+          <div class="faq-a"><div><p>Secara umum, pemeriksaan dan pembersihan gigi dianjurkan setiap 6 bulan sekali. Dokter dapat menyesuaikan jadwal kontrol sesuai kondisi Anda.</p></div></div>
+        </div>
+        <div class="faq-item" data-anim="up" data-delay="4">
+          <button class="faq-q" aria-expanded="false"><span>Bagaimana kebersihan alat di klinik dijaga?</span><i class="faq-plus" aria-hidden="true"></i></button>
+          <div class="faq-a"><div><p>Kebersihan adalah prioritas kami. Alat perawatan melalui prosedur sterilisasi dan ruang perawatan dibersihkan secara rutin demi keamanan setiap pasien.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="booking section-pad" id="booking">
+      <div class="booking-card">
+        <div class="booking-copy">
+          <div class="section-kicker light" data-anim="fade">08 — BUAT JANJI</div>
+          <h2 class="split">Senyum sehat dimulai dari <em>percakapan.</em></h2>
+          <p data-anim="up">Ingin bertanya atau membuat janji kunjungan? Isi formulir singkat ini dan pesan Anda akan diteruskan ke WhatsApp klinik.</p>
+          <a class="wa-big" data-link="whatsapp" href="#" target="_blank" rel="noopener" data-anim="up" data-delay="1">
+            <span class="wa-ic"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span>
+            <span><small>Lebih cepat via</small><strong>Chat WhatsApp</strong></span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+        <form class="booking-form" id="bookingForm" data-anim="right" novalidate>
+          <div class="form-head"><strong>Formulir Janji Temu</strong><small>Hanya butuh ±1 menit</small></div>
+          <div class="field"><input id="name" name="name" type="text" placeholder=" " autocomplete="name" required><label for="name">Nama lengkap</label></div>
+          <div class="field"><input id="phone" name="phone" type="tel" placeholder=" " autocomplete="tel" inputmode="tel" required><label for="phone">Nomor WhatsApp</label></div>
+          <div class="field">
+            <select id="interest" name="interest" required>
+              <option value="" disabled selected hidden></option>
+              <option>Pemeriksaan &amp; konsultasi</option>
+              <option>Pembersihan karang gigi</option>
+              <option>Tambal gigi</option>
+              <option>Kawat gigi (ortodonti)</option>
+              <option>Pemutihan gigi</option>
+              <option>Perawatan gigi anak</option>
+              <option>Informasi lainnya</option>
+            </select>
+            <label for="interest">Keperluan konsultasi</label>
+          </div>
+          <div class="field"><textarea id="message" name="message" rows="3" placeholder=" "></textarea><label for="message">Pesan tambahan (opsional)</label></div>
+          <button class="button button-gold form-submit" type="submit"><span>Kirim via WhatsApp</span> <span class="arrow">↗</span></button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK ============ -->
+    <section class="contact section-pad" id="kontak">
+      <span class="ag-orb ag-sphere o-c1" aria-hidden="true" data-depth="-36" data-float="14" data-period="6.5" data-phase="2.2" data-rise="0.22"></span>
+      <div class="contact-info">
+        <div class="section-kicker" data-anim="fade">09 — KUNJUNGI KAMI</div>
+        <h2 class="split">Let’s take care of your <em>smile.</em></h2>
+        <div class="contact-cards">
+          <div class="c-card" data-anim="up"><span class="c-ic"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>LOKASI</small><strong>DE DENTAL — Metland Cibitung</strong><p>Metland Cibitung, Kabupaten Bekasi, Jawa Barat</p><a class="inline-link" data-link="maps" href="#" target="_blank" rel="noopener">Buka di Google Maps ↗</a></div></div>
+          <div class="c-card" data-anim="up" data-delay="1"><span class="c-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>JAM OPERASIONAL</small><strong>Hubungi klinik</strong><p>Untuk jam operasional &amp; jadwal dokter terbaru.</p></div></div>
+          <div class="c-card" data-anim="up" data-delay="2"><span class="c-ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><small>KONTAK</small><strong>WhatsApp &amp; Instagram</strong><p>Tanya jawab, reservasi, dan info promo.</p><a class="inline-link" data-link="whatsapp" href="#" target="_blank" rel="noopener">Chat sekarang ↗</a></div></div>
+        </div>
+      </div>
+      <div class="map-wrap" data-anim="zoom">
+        <iframe title="Peta lokasi DE DENTAL Metland Cibitung" src="https://www.google.com/maps?q=DE%20Dental%20Metland%20Cibitung&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-lenis-prevent></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-cta">
+      <h2 class="split">Siap untuk <em>senyum terbaikmu?</em></h2>
+      <a class="button button-gold magnetic" href="#booking"><span>Buat Janji</span> <span class="arrow">↗</span></a>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="assets/logo-de-dental.png" alt="DE DENTAL" class="footer-logo">
+        <p>Tempat di mana kenyamanan dan kualitas perawatan menjadi prioritas kami.</p>
+        <div class="socials">
+          <a data-link="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram" class="s-ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg></a>
+          <a data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" class="s-wa"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+          <a data-link="tiktok" href="#" target="_blank" rel="noopener" aria-label="TikTok" class="s-tt"><svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 2.6 2.4 4.4 5 4.6"/></svg></a>
+          <a data-link="facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook" class="s-fb"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"/></svg></a>
+          <a data-link="maps" href="#" target="_blank" rel="noopener" aria-label="Google Maps" class="s-gm"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <a href="#tentang">Tentang Kami</a><a href="#layanan">Layanan</a><a href="#dokter">Dokter</a><a href="#fasilitas">Fasilitas</a><a href="#testimoni">Testimoni</a><a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Layanan</h4>
+        <a href="#layanan">Pemeriksaan &amp; Konsultasi</a><a href="#layanan">Pembersihan Karang Gigi</a><a href="#layanan">Tambal Gigi</a><a href="#layanan">Kawat Gigi</a><a href="#layanan">Perawatan Gigi Anak</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hubungi Kami</h4>
+        <p class="f-line"><svg class="ic" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Metland Cibitung, Kab. Bekasi, Jawa Barat</p>
+        <a class="f-line" data-link="whatsapp" href="#" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>WhatsApp Klinik</a>
+        <a class="f-line" data-link="instagram" href="#" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</a>
+        <a class="f-line" href="#booking"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Buat Janji Online</a>
+      </div>
+    </div>
+
+    <div class="footer-watermark" aria-hidden="true">DE DENTAL</div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> DE DENTAL Metland Cibitung. All rights reserved.</span>
+      <a href="#beranda" class="back-top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- Back to top (progress ring) -->
+  <a class="to-top" href="#beranda" aria-label="Kembali ke atas">
+    <svg class="to-top-ring" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><circle class="to-top-bar" cx="24" cy="24" r="21" pathLength="100"/></svg>
+    <svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp DE DENTAL">
+    <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+    <span class="wa-tip">Butuh bantuan? Chat kami</span>
+  </a>
+
+  <!-- Bilah aksi cepat (khusus HP) -->
+  <nav class="m-bar" aria-label="Aksi cepat">
+    <a class="m-wa" data-link="whatsapp" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>WhatsApp</a>
+    <a class="m-book" href="#booking">Buat Janji <span class="arrow">↗</span></a>
+  </nav>
+
+  <!-- Lightbox -->
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Foto fasilitas">
+    <button class="lb-close" aria-label="Tutup"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <img alt="">
+  </div>
+
+  <!-- SVG sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.3c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1 1.4 1.7 1.9.6.4 1 .6 1.2.7.2.1.4 0 .5-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.2.4.4 0 .3 0 1-.5 1.5-.4.4-1.2.8-2 .7-1-.1-2.4-.6-3.8-1.8-1.6-1.3-2.4-2.9-2.6-3.6-.2-.8 0-1.6.3-2z" fill="currentColor"/></symbol>
+  </svg>
+</body>
+</html>
